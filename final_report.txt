@@ -1,0 +1,24 @@
+DATASET ANALYSIS REPORT
+==================================================
+
+NUMERICAL DATA ANALYSIS
+------------------------------
+Data Points Analyzed: 6
+Total Sum: 505.00
+Average: 84.17
+Minimum: 67.00
+Maximum: 95.00
+Performance Status: High Performance
+Threshold Used: 80.0
+
+CATEGORICAL DATA ANALYSIS
+------------------------------
+Unique Categories Found: 4
+List of Categories:
+  • Chemistry
+  • Physics
+  • Biology
+  • Math
+
+==================================================
+Report generated successfully!
